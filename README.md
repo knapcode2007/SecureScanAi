@@ -1,4 +1,4 @@
-# SecureScan AI
+# SecureScan AI   link: https://securescanai-alpha.vercel.app/
 
 AI-powered cybersecurity dashboard for scanning suspicious URLs via **VirusTotal** and analyzing potential phishing emails via **Google Gemini**, with anonymous session-scoped scan history persisted in **Supabase PostgreSQL**.
 
